@@ -1,0 +1,6 @@
+{
+  "name": "handoff",
+  "version": "0.1.0",
+  "description": "Planner and Builder sessions working together through .claude/handoff.md: /handoff sends the plan, /report sends progress back, the status line shows the Builder's step.",
+  "types": "./types/index.d.ts"
+}

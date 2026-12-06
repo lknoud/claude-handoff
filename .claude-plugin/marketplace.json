@@ -1,0 +1,5 @@
+{
+  "name": "claude-handoff",
+  "owner": { "name": "lknoud" },
+  "plugins": [{ "name": "handoff", "source": "./" }]
+}
