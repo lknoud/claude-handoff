@@ -25,7 +25,7 @@ From a shell:
 claude plugin install handoff --marketplace lknoud/claude-handoff
 ```
 
-This repository is private: installing it needs read access to it on GitHub and a git credential for github.com on your machine (an SSH key, or `gh auth login` then `gh auth setup-git`).
+This repository is public: anyone can install the mod with the line above, with no GitHub setup needed.
 
 ## Commands
 
